@@ -1,7 +1,7 @@
 {
   "name": "@neosjs/create-release",
   "type": "module",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "packageManager": "pnpm@10.33.0",
   "description": "npm create @neosjs/release 入口包, 转发到 @neosjs/release --init",
   "author": "NeosJS",
