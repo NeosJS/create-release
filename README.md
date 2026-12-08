@@ -8,7 +8,7 @@
 
 `npm create @neosjs/release` 的入口包，把参数原样转发给 [`@neosjs/release`](https://docs.neosjs.com/release/) 的 `release --init`。
 
-## 使用
+## 🦄 使用
 
 在项目根目录执行：
 

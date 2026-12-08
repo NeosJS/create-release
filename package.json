@@ -6,6 +6,14 @@
   "description": "npm create @neosjs/release 入口包, 转发到 @neosjs/release --init",
   "author": "NeosJS",
   "license": "MIT",
+  "homepage": "https://docs.neosjs.com/release/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NeosJS/create-release.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NeosJS/create-release/issues"
+  },
   "keywords": [
     "neosjs",
     "create-release",
