@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1](https://github.com/NeosJS/create-release/compare/v1.0.0...v1.0.1) (2026-12-09)
+
+### ❤️ Contributors
+
+- 听着情歌流泪 ([@boboxiao](https://github.com/boboxiao))
+
 ## 1.0.0 (2026-12-08)
 
 ### ✨ Features
