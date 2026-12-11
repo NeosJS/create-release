@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.0](https://github.com/NeosJS/create-release/compare/v1.0.1...v1.1.0) (2026-12-11)
+
+### ✨ Features
+
+* 跟进 @neosjs/release 2.0, 转发到 init 子命令 ([8bfee84](https://github.com/NeosJS/create-release/commit/8bfee84a8ca90dd2875876a8f33a9f02bdab1758))
+
+### ❤️ Contributors
+
+- 听着情歌流泪
+
 ## [1.0.1](https://github.com/NeosJS/create-release/compare/v1.0.0...v1.0.1) (2026-12-09)
 
 ### ❤️ Contributors
