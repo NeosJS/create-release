@@ -44,22 +44,22 @@ function setupSandbox(t, { releaseScript, bin = { release: 'dist/release.js' } }
 }
 
 describe('@neosjs/create-release 转发入口', () => {
-  it('原样转发参数给 @neosjs/release --init, 剥掉最前面的 --', (t) => {
+  it('原样转发参数给 @neosjs/release init, 剥掉最前面的 --', (t) => {
     const { root, wrapper } = setupSandbox(t, {
       releaseScript: 'process.stdout.write(JSON.stringify(process.argv.slice(2)))\n'
     })
 
     const direct = spawnSync(process.execPath, [wrapper, '--npm', '--github', '-y'], { cwd: root, encoding: 'utf8' })
     assert.equal(direct.status, 0, direct.stderr)
-    assert.deepEqual(JSON.parse(direct.stdout), ['--init', '--npm', '--github', '-y'])
+    assert.deepEqual(JSON.parse(direct.stdout), ['init', '--npm', '--github', '-y'])
 
     const withSeparator = spawnSync(process.execPath, [wrapper, '--', '--format', 'ts', '--dir', 'app'], { cwd: root, encoding: 'utf8' })
     assert.equal(withSeparator.status, 0, withSeparator.stderr)
-    assert.deepEqual(JSON.parse(withSeparator.stdout), ['--init', '--format', 'ts', '--dir', 'app'])
+    assert.deepEqual(JSON.parse(withSeparator.stdout), ['init', '--format', 'ts', '--dir', 'app'])
 
     const empty = spawnSync(process.execPath, [wrapper], { cwd: root, encoding: 'utf8' })
     assert.equal(empty.status, 0, empty.stderr)
-    assert.deepEqual(JSON.parse(empty.stdout), ['--init'])
+    assert.deepEqual(JSON.parse(empty.stdout), ['init'])
   })
 
   it('原样传递子进程的退出码与字符串形式的 bin', (t) => {

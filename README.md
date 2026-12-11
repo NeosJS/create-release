@@ -6,7 +6,7 @@
 
 </div>
 
-`npm create @neosjs/release` 的入口包，把参数原样转发给 [`@neosjs/release`](https://docs.neosjs.com/release/) 的 `release --init`。
+`npm create @neosjs/release` 的入口包，把参数原样转发给 [`@neosjs/release`](https://docs.neosjs.com/release/) 的 `release init`。
 
 ## 🦄 使用
 
@@ -32,9 +32,9 @@ bun create @neosjs/release@latest
 npm create @neosjs/release@latest -- -y --npm --github --scripts lint,test
 ```
 
-如果你已经安装了 `@neosjs/release`，可以直接运行 `release --init`（或 `npx @neosjs/release --init`），两者行为完全一致。
+如果你已经安装了 `@neosjs/release`，可以直接运行 `release init`（或 `npx @neosjs/release init`），两者行为完全一致。
 
-完整选项与规则见 [`@neosjs/release` 命令行参考](https://docs.neosjs.com/release/cli.html#生成发版配置--init)。
+完整选项与规则见 [`@neosjs/release` 命令行参考](https://docs.neosjs.com/release/cli.html#生成发版配置-release-init)。
 
 需要 Node.js `^22.22.2 || ^24.15.0 || >=26.0.0`。
 

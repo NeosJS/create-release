@@ -23,7 +23,7 @@ const entry = path.resolve(path.dirname(pkgPath), bin)
 const args = process.argv.slice(2)
 const forwarded = args[0] === '--' ? args.slice(1) : args
 
-const child = spawn(process.execPath, [entry, '--init', ...forwarded], { stdio: 'inherit' })
+const child = spawn(process.execPath, [entry, 'init', ...forwarded], { stdio: 'inherit' })
 
 // 终端里按 Ctrl+C 时 SIGINT 已发往整个前台进程组 (包含子进程): 这里只阻止本进程提前退出, 等子进程完成清屏与清理后按它的退出码结束
 // 非终端场景下 SIGINT / SIGTERM / SIGHUP 可能只发给本进程, 转发给子进程
